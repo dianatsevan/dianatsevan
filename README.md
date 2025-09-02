@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there, I'm Diana 👋
 
-<!--
-**dianatsevan/dianatsevan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+✨ Frontend Developer
 
-Here are some ideas to get you started:
+📍 Based in Warsaw, Poland  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 6+ years of experience building modern web apps  
+
+🌱 I’m currently learning UI/UX Design
+
+## 🔧 Tech Stack
+- React, Vue3, TypeScript, JavaScript
+- HTML, CSS, SASS, familiar with Tailwind, MUI
+- Jest, RTL, React Query
